@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T19:54:40.044Z",
+  "generatedAt": "2026-12-21T11:03:01.665Z",
   "renderJs": false,
-  "total": 32,
+  "total": 31,
   "alive": [
     {
       "slug": "attio",
       "name": "Attio",
-      "checkedAt": "2026-12-14T19:53:45.955Z",
+      "checkedAt": "2026-12-21T11:01:44.447Z",
       "httpVerdict": "ERROR",
       "url": "https://attio.com",
       "checks": [
@@ -16,7 +16,7 @@
           "fetchOk": true,
           "content": "REAL",
           "alive": true,
-          "words": 1840
+          "words": 1847
         }
       ],
       "verdict": "ALIVE"
@@ -24,7 +24,7 @@
     {
       "slug": "bombora",
       "name": "Bombora",
-      "checkedAt": "2026-12-14T19:53:46.701Z",
+      "checkedAt": "2026-12-21T11:01:45.085Z",
       "httpVerdict": "BROKEN",
       "url": "https://bombora-partners.atlassian.net/wiki/spaces/DOC/pages/1212420/Bombora+API",
       "checks": [
@@ -42,7 +42,7 @@
           "fetchOk": true,
           "content": "REAL",
           "alive": true,
-          "words": 830
+          "words": 836
         }
       ],
       "verdict": "ALIVE"
@@ -50,7 +50,7 @@
     {
       "slug": "qrev",
       "name": "QRev",
-      "checkedAt": "2026-12-14T19:53:48.956Z",
+      "checkedAt": "2026-12-21T11:01:47.079Z",
       "httpVerdict": "BROKEN",
       "url": "https://github.com/qrev-ai/qrev",
       "checks": [
@@ -78,7 +78,7 @@
     {
       "slug": "definitive-healthcare",
       "name": "Definitive Healthcare",
-      "checkedAt": "2026-12-14T19:53:49.898Z",
+      "checkedAt": "2026-12-21T11:01:49.141Z",
       "httpVerdict": "BROKEN",
       "url": "https://api.defhc.com/v4/Documentation",
       "checks": [
@@ -98,7 +98,35 @@
           "fetchOk": true,
           "content": "REAL",
           "alive": true,
-          "words": 2311
+          "words": 1268
+        }
+      ],
+      "verdict": "ALIVE"
+    },
+    {
+      "slug": "inframail",
+      "name": "Inframail",
+      "checkedAt": "2026-12-21T11:01:50.337Z",
+      "httpVerdict": "BROKEN",
+      "url": "https://help.inframail.io/collections/api-zr0xx",
+      "checks": [
+        {
+          "url": "https://help.inframail.io/collections/api-zr0xx",
+          "key": "docs",
+          "fetchOk": false,
+          "error": {
+            "code": "FETCH_TARGET_NOT_FOUND",
+            "details": [],
+            "message": "The target URL was not found"
+          }
+        },
+        {
+          "url": "https://inframail.io",
+          "key": "website",
+          "fetchOk": true,
+          "content": "REAL",
+          "alive": true,
+          "words": 2973
         }
       ],
       "verdict": "ALIVE"
@@ -106,7 +134,7 @@
     {
       "slug": "get-sales",
       "name": "GetSales.io",
-      "checkedAt": "2026-12-14T19:53:50.975Z",
+      "checkedAt": "2026-12-21T11:01:51.225Z",
       "httpVerdict": "BROKEN",
       "url": "https://getsales.io/api",
       "checks": [
@@ -126,61 +154,7 @@
           "fetchOk": true,
           "content": "REAL",
           "alive": true,
-          "words": 4484
-        }
-      ],
-      "verdict": "ALIVE"
-    },
-    {
-      "slug": "inframail",
-      "name": "Inframail",
-      "checkedAt": "2026-12-14T19:53:51.760Z",
-      "httpVerdict": "BROKEN",
-      "url": "https://help.inframail.io/collections/api-zr0xx",
-      "checks": [
-        {
-          "url": "https://help.inframail.io/collections/api-zr0xx",
-          "key": "docs",
-          "fetchOk": false,
-          "error": {
-            "code": "FETCH_TARGET_NOT_FOUND",
-            "details": [],
-            "message": "The target URL was not found"
-          }
-        },
-        {
-          "url": "https://www.inframail.io/",
-          "key": "website",
-          "fetchOk": true,
-          "content": "REAL",
-          "alive": true,
-          "words": 2994
-        }
-      ],
-      "verdict": "ALIVE"
-    },
-    {
-      "slug": "mattermark",
-      "name": "Mattermark",
-      "checkedAt": "2026-12-14T19:53:53.108Z",
-      "httpVerdict": "ERROR",
-      "url": "https://mattermark.com/api/",
-      "checks": [
-        {
-          "url": "https://mattermark.com/api/",
-          "key": "docs",
-          "fetchOk": true,
-          "content": "REAL",
-          "alive": true,
-          "words": 608
-        },
-        {
-          "url": "https://mattermark.com",
-          "key": "website",
-          "fetchOk": true,
-          "content": "REAL",
-          "alive": true,
-          "words": 584
+          "words": 4497
         }
       ],
       "verdict": "ALIVE"
@@ -188,7 +162,7 @@
     {
       "slug": "pandadoc",
       "name": "PandaDoc",
-      "checkedAt": "2026-12-14T19:53:56.420Z",
+      "checkedAt": "2026-12-21T11:01:52.339Z",
       "httpVerdict": "ERROR",
       "url": "https://developers.pandadoc.com/",
       "checks": [
@@ -198,7 +172,7 @@
           "fetchOk": true,
           "content": "REAL",
           "alive": true,
-          "words": 257
+          "words": 278
         },
         {
           "url": "https://www.pandadoc.com",
@@ -206,7 +180,7 @@
           "fetchOk": true,
           "content": "REAL",
           "alive": true,
-          "words": 1115
+          "words": 1134
         }
       ],
       "verdict": "ALIVE"
@@ -214,7 +188,7 @@
     {
       "slug": "nocrm",
       "name": "noCRM.io",
-      "checkedAt": "2026-12-14T19:53:58.084Z",
+      "checkedAt": "2026-12-21T11:01:53.683Z",
       "httpVerdict": "ERROR",
       "url": "https://www.nocrm.io/en",
       "checks": [
@@ -224,7 +198,7 @@
           "fetchOk": true,
           "content": "REAL",
           "alive": true,
-          "words": 2418
+          "words": 1764
         }
       ],
       "verdict": "ALIVE"
@@ -232,7 +206,7 @@
     {
       "slug": "enrich-so",
       "name": "Enrich.so",
-      "checkedAt": "2026-12-14T19:53:58.510Z",
+      "checkedAt": "2026-12-21T11:01:54.077Z",
       "httpVerdict": "ERROR",
       "url": "https://doc.enrich.so/",
       "checks": [
@@ -247,10 +221,12 @@
         {
           "url": "https://enrich.so",
           "key": "website",
-          "fetchOk": true,
-          "content": "REAL",
-          "alive": true,
-          "words": 779
+          "fetchOk": false,
+          "error": {
+            "code": "FETCH_TARGET_UNREACHABLE",
+            "details": [],
+            "message": "The target URL could not be reached (connection failed or timed out)"
+          }
         }
       ],
       "verdict": "ALIVE"
@@ -258,7 +234,7 @@
     {
       "slug": "koala",
       "name": "Koala",
-      "checkedAt": "2026-12-14T19:54:01.918Z",
+      "checkedAt": "2026-12-21T11:02:14.929Z",
       "httpVerdict": "ERROR",
       "url": "https://getkoala.com/docs/uploads-and-imports",
       "checks": [
@@ -286,7 +262,7 @@
     {
       "slug": "getsignals",
       "name": "GetSignals",
-      "checkedAt": "2026-12-14T19:54:08.135Z",
+      "checkedAt": "2026-12-21T11:02:24.123Z",
       "httpVerdict": "BROKEN",
       "url": "https://docs.getsignals.ai/api-reference/introduction",
       "checks": [
@@ -306,7 +282,7 @@
           "fetchOk": true,
           "content": "REAL",
           "alive": true,
-          "words": 771
+          "words": 828
         }
       ],
       "verdict": "ALIVE"
@@ -314,7 +290,7 @@
     {
       "slug": "clado",
       "name": "Clado",
-      "checkedAt": "2026-12-14T19:54:10.286Z",
+      "checkedAt": "2026-12-21T11:02:25.312Z",
       "httpVerdict": "ERROR",
       "url": "https://docs.clado.ai/api-reference/introduction",
       "checks": [
@@ -342,7 +318,7 @@
     {
       "slug": "copyfactory",
       "name": "CopyFactory",
-      "checkedAt": "2026-12-14T19:54:18.212Z",
+      "checkedAt": "2026-12-21T11:02:33.503Z",
       "httpVerdict": "ERROR",
       "url": "https://developers.copyfactory.io/",
       "checks": [
@@ -368,7 +344,7 @@
     {
       "slug": "penny",
       "name": "Penny",
-      "checkedAt": "2026-12-14T19:54:19.328Z",
+      "checkedAt": "2026-12-21T11:02:34.774Z",
       "httpVerdict": "ERROR",
       "url": "https://getpenny.com/using-the-penny-apis/",
       "checks": [
@@ -377,9 +353,9 @@
           "key": "docs",
           "fetchOk": false,
           "error": {
-            "code": "FETCH_TARGET_UNREACHABLE",
+            "code": "FETCH_TARGET_NOT_FOUND",
             "details": [],
-            "message": "The target URL could not be reached (connection failed or timed out)"
+            "message": "The target URL was not found"
           }
         },
         {
@@ -396,7 +372,7 @@
     {
       "slug": "scout",
       "name": "Scout",
-      "checkedAt": "2026-12-14T19:54:21.017Z",
+      "checkedAt": "2026-12-21T11:02:38.759Z",
       "httpVerdict": "ERROR",
       "url": "http://docs.scoutv2.apiary.io",
       "checks": [
@@ -424,7 +400,7 @@
     {
       "slug": "salesmonk",
       "name": "SalesMonk",
-      "checkedAt": "2026-12-14T19:54:28.196Z",
+      "checkedAt": "2026-12-21T11:02:52.236Z",
       "httpVerdict": "ERROR",
       "url": "https://docs.salesmonk.ai/",
       "checks": [
@@ -442,7 +418,7 @@
     {
       "slug": "intellizence",
       "name": "Intellizence",
-      "checkedAt": "2026-12-14T19:54:28.916Z",
+      "checkedAt": "2026-12-21T11:02:52.779Z",
       "httpVerdict": "BROKEN",
       "url": "https://docs.intellizence.com",
       "checks": [
@@ -468,7 +444,7 @@
     {
       "slug": "perplexity",
       "name": "Perplexity AI",
-      "checkedAt": "2026-12-14T19:54:29.723Z",
+      "checkedAt": "2026-12-21T11:02:53.575Z",
       "httpVerdict": "BROKEN",
       "url": "https://docs.perplexity.ai/docs/getting-started/overview",
       "checks": [
@@ -478,7 +454,7 @@
           "fetchOk": true,
           "content": "REAL",
           "alive": true,
-          "words": 505
+          "words": 658
         },
         {
           "url": "https://www.perplexity.ai",
@@ -494,7 +470,7 @@
     {
       "slug": "reachkit",
       "name": "ReachKit",
-      "checkedAt": "2026-12-14T19:54:30.842Z",
+      "checkedAt": "2026-12-21T11:02:54.899Z",
       "httpVerdict": "ERROR",
       "url": "https://reachkit.ai/help/articles/api-documentation",
       "checks": [
@@ -510,37 +486,9 @@
       "verdict": "ALIVE"
     },
     {
-      "slug": "persistiq",
-      "name": "PersistIQ",
-      "checkedAt": "2026-12-14T19:54:32.057Z",
-      "httpVerdict": "BROKEN",
-      "url": "https://www.persistq.com/docs",
-      "checks": [
-        {
-          "url": "https://www.persistq.com/docs",
-          "key": "docs",
-          "fetchOk": false,
-          "error": {
-            "code": "FETCH_TARGET_NOT_FOUND",
-            "details": [],
-            "message": "The target URL was not found"
-          }
-        },
-        {
-          "url": "https://www.persistiq.com/",
-          "key": "website",
-          "fetchOk": true,
-          "content": "REAL",
-          "alive": true,
-          "words": 604
-        }
-      ],
-      "verdict": "ALIVE"
-    },
-    {
       "slug": "revreply",
       "name": "RevReply",
-      "checkedAt": "2026-12-14T19:54:34.406Z",
+      "checkedAt": "2026-12-21T11:02:55.518Z",
       "httpVerdict": "BROKEN",
       "url": "https://revreply.apidog.io/",
       "checks": [
@@ -566,9 +514,37 @@
       "verdict": "ALIVE"
     },
     {
+      "slug": "persistiq",
+      "name": "PersistIQ",
+      "checkedAt": "2026-12-21T11:02:56.436Z",
+      "httpVerdict": "BROKEN",
+      "url": "https://www.persistq.com/docs",
+      "checks": [
+        {
+          "url": "https://www.persistq.com/docs",
+          "key": "docs",
+          "fetchOk": false,
+          "error": {
+            "code": "FETCH_TARGET_NOT_FOUND",
+            "details": [],
+            "message": "The target URL was not found"
+          }
+        },
+        {
+          "url": "https://www.persistiq.com/",
+          "key": "website",
+          "fetchOk": true,
+          "content": "REAL",
+          "alive": true,
+          "words": 604
+        }
+      ],
+      "verdict": "ALIVE"
+    },
+    {
       "slug": "pipeliner-crm",
       "name": "Pipeliner CRM",
-      "checkedAt": "2026-12-14T19:54:35.488Z",
+      "checkedAt": "2026-12-21T11:02:58.103Z",
       "httpVerdict": "ERROR",
       "url": "https://developers.coevera.com/get-started/quickstart/",
       "checks": [
@@ -586,7 +562,7 @@
     {
       "slug": "apparound",
       "name": "Apparound",
-      "checkedAt": "2026-12-14T19:54:36.157Z",
+      "checkedAt": "2026-12-21T11:02:58.509Z",
       "httpVerdict": "ERROR",
       "url": "https://www.apparound.com",
       "checks": [
@@ -604,7 +580,7 @@
     {
       "slug": "loopio",
       "name": "Loopio",
-      "checkedAt": "2026-12-14T19:54:36.514Z",
+      "checkedAt": "2026-12-21T11:02:58.786Z",
       "httpVerdict": "ERROR",
       "url": "https://loopio.stoplight.io/",
       "checks": [
@@ -622,7 +598,7 @@
     {
       "slug": "brandfetch",
       "name": "Brandfetch",
-      "checkedAt": "2026-12-14T19:54:37.350Z",
+      "checkedAt": "2026-12-21T11:02:59.215Z",
       "httpVerdict": "BROKEN",
       "url": "https://docs.brandfetch.com/get-started",
       "checks": [
@@ -632,7 +608,7 @@
           "fetchOk": true,
           "content": "REAL",
           "alive": true,
-          "words": 881
+          "words": 880
         },
         {
           "url": "https://brandfetch.com",
@@ -648,7 +624,7 @@
     {
       "slug": "sales-crusader",
       "name": "Sales Crusader",
-      "checkedAt": "2026-12-14T19:54:38.040Z",
+      "checkedAt": "2026-12-21T11:03:00.006Z",
       "httpVerdict": "BROKEN",
       "url": "https://salescrusader.com/developers",
       "checks": [
@@ -674,7 +650,7 @@
     {
       "slug": "reachinbox",
       "name": "ReachInbox",
-      "checkedAt": "2026-12-14T19:54:39.715Z",
+      "checkedAt": "2026-12-21T11:03:01.394Z",
       "httpVerdict": "ERROR",
       "url": "https://docs.reachinbox.ai/",
       "checks": [
@@ -690,12 +666,34 @@
       "verdict": "ALIVE"
     }
   ],
-  "dead": [],
+  "dead": [
+    {
+      "slug": "playbook-ai",
+      "name": "Playbook",
+      "checkedAt": "2026-12-21T11:02:54.128Z",
+      "httpVerdict": "ERROR",
+      "url": "https://playbookai.com",
+      "checks": [
+        {
+          "url": "https://playbookai.com",
+          "key": "website",
+          "fetchOk": false,
+          "error": {
+            "code": "FETCH_ERROR",
+            "details": [],
+            "message": "An error occurred while fetching the URL"
+          }
+        }
+      ],
+      "verdict": "DEAD",
+      "reason": "fetch error ([object Object])"
+    }
+  ],
   "unverifiable": [
     {
       "slug": "trestle-iq",
       "name": "Trestle IQ",
-      "checkedAt": "2026-12-14T19:54:01.918Z",
+      "checkedAt": "2026-12-21T11:02:14.929Z",
       "httpVerdict": "ERROR",
       "url": "",
       "verdict": "UNVERIFIABLE",
@@ -704,7 +702,7 @@
     {
       "slug": "leadleap",
       "name": "LeadLeap",
-      "checkedAt": "2026-12-14T19:54:29.723Z",
+      "checkedAt": "2026-12-21T11:02:53.575Z",
       "httpVerdict": "ERROR",
       "url": "",
       "verdict": "UNVERIFIABLE",
@@ -713,31 +711,23 @@
     {
       "slug": "siteenrich",
       "name": "SiteEnrich",
-      "checkedAt": "2026-12-14T19:54:38.040Z",
-      "httpVerdict": "ERROR",
-      "url": "",
-      "verdict": "UNVERIFIABLE",
-      "detail": "no URL to deep-check"
-    },
-    {
-      "slug": "playbook-ai",
-      "name": "Playbook",
-      "checkedAt": "2026-12-14T19:54:39.715Z",
+      "checkedAt": "2026-12-21T11:03:00.006Z",
       "httpVerdict": "ERROR",
       "url": "",
       "verdict": "UNVERIFIABLE",
       "detail": "no URL to deep-check"
     }
   ],
-  "deadSlugs": [],
+  "deadSlugs": [
+    "playbook-ai"
+  ],
   "aliveSlugs": [
     "attio",
     "bombora",
     "qrev",
     "definitive-healthcare",
-    "get-sales",
     "inframail",
-    "mattermark",
+    "get-sales",
     "pandadoc",
     "nocrm",
     "enrich-so",
@@ -751,8 +741,8 @@
     "intellizence",
     "perplexity",
     "reachkit",
-    "persistiq",
     "revreply",
+    "persistiq",
     "pipeliner-crm",
     "apparound",
     "loopio",
